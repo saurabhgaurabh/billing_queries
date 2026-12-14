@@ -217,7 +217,7 @@ CREATE TABLE purchase_items (
     total DECIMAL(12,2)
 );
 
-								----------- new table to store  the items/products ---------------
+								----------- new table to store  the items/products recommended (AG) ---------------
 create table items(
 	item_id bigint PRIMARY KEY AUTO_INCREMENT,
     item_name varchar(140)
