@@ -217,10 +217,9 @@ CREATE TABLE purchase_items (
 
 								-----------  e percent values table ---------------
 CREATE TABLE e_percent_values (
-    epercent_id INT ,
-    epercent_code VARCHAR(50),
-    epercent_value VARCHAR(140),
-    is_active TINYINT DEFAULT 1,
-    created_at DATETIME DEFAULT CURRENT_TIMESTAMP
-	primary key(enum_id,enum_code)
+    epercent_id INT AUTO_INCREMENT PRIMARY KEY,
+    epercent_code VARCHAR(50) UNIQUE,
+    epercent_value DECIMAL(5,2) NOT NULL,
+    is_active TINYINT(1) DEFAULT 1,
+    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 );
