@@ -1,3 +1,5 @@
+SET FOREIGN_KEY_CHECKS = 0; to disable the foreign key
+
 ////////////////////////////////////////////////////////////////////
 CREATE TABLE customers (
     customer_id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
