@@ -215,11 +215,16 @@ CREATE TABLE purchase_items (
     total DECIMAL(12,2)
 );
 
-								-----------  e percent values table ---------------
-CREATE TABLE e_percent_values (
-    epercent_id INT AUTO_INCREMENT PRIMARY KEY,
-    epercent_code VARCHAR(50) UNIQUE,
-    epercent_value DECIMAL(5,2) NOT NULL,
-    is_active TINYINT(1) DEFAULT 1,
-    created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+								----------- new table to store  the items/products ---------------
+create table items(
+	item_id bigint PRIMARY KEY AUTO_INCREMENT,
+    item_name varchar(140)
+);
+
+CREATE TABLE item_stock(
+    id bigint AUTO_INCREMENT,
+	item_id bigint,
+    quantity bigint,
+  	unit_price decimal(18,2),
+    CONSTRAINT fk_item FOREIGN KEY item_id REFERENCES items(item_id)
 );
