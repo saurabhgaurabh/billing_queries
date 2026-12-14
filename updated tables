@@ -228,5 +228,6 @@ CREATE TABLE item_stock(
 	item_id bigint,
     quantity bigint,
   	unit_price decimal(18,2),
+	is_active TINYINT(1) DEFAULT 1,
     CONSTRAINT fk_item FOREIGN KEY item_id REFERENCES items(item_id)
 );
