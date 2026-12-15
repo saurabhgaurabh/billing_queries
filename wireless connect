@@ -1,0 +1,28 @@
+Method 1 (Recommended) - ADB Wireless
+Step 1: Phone me Developer Options ON karo
+Step 2: Phone aur Laptop same WiFi par hone chahiye
+Step 3: Phone ka IP Address dekho
+          -> Settings → WiFi → Connected Network
+          -> Example: 192.168.29.120
+Step 4: Terminal open karo
+      ->  Check ADB install hai ya nahi
+      -> adb devices
+Step 5: Agar pehli baar connect kar rahe ho
+      -> Phone ko USB se connect karo.
+      -> Run:adb tcpip 5555
+      -> Output:restarting in TCP mode port: 5555
+Step 6: USB hata do
+      -> Ab run karo
+      -> adb connect 192.168.29.120:5555
+      -> Output: connected to 192.168.29.120:5555
+
+Step 7: Verify
+        -> adb devices
+        -> 192.168.29.120:5555 device
+
+Step 8: Run App
+        -> npx react-native run-android
+        -> Ya agar Metro already chal raha hai:
+        -> npx react-native start
+        -> Dusre terminal me:
+        -> npx react-native run-android
